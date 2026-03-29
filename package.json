@@ -1,0 +1,13 @@
+{
+  "name": "nano-banana-api",
+  "version": "1.0.0",
+  "description": "Nano Banana image generation API server",
+  "scripts": {
+    "start": "bun run src/server.ts",
+    "dev": "bun --watch src/server.ts"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}
